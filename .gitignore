@@ -1,0 +1,9 @@
+node_modules/
+test-results/
+playwright-report/
+playwright/.cache/
+Screenshots/
+results.xml
+.env
+.DS_Store
+.vscode/

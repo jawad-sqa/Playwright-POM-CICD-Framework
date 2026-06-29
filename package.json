@@ -1,0 +1,19 @@
+{
+  "name": "playwright-web-automation-framework",
+  "version": "1.0.0",
+  "description": "A Page Object Model Playwright (JavaScript) web automation framework with tagged suites, custom fixtures, a custom reporter and CI/CD (GitHub Actions + Azure DevOps).",
+  "keywords": ["playwright", "automation", "pom", "javascript", "e2e", "ci-cd"],
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.49.0",
+    "fs-extra": "^11.2.0"
+  },
+  "scripts": {
+    "clear": "node ./Utils/clearDirectory.mjs",
+    "smoke": "npm run clear && npx playwright test --grep \"@smoke\" --project=chromium",
+    "regression": "npm run clear && npx playwright test --grep \"@regression\" --project=chromium",
+    "test": "npm run clear && npx playwright test --project=chromium",
+    "test:headed": "npm run clear && npx playwright test --project=chromium --headed",
+    "report": "npx playwright show-report"
+  }
+}
